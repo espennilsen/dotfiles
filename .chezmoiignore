@@ -1,2 +1,7 @@
 README.md
 scripts/
+
+{{ if not (and (eq .chezmoi.os "linux") (stat "/usr/share/omarchy/default/hypr/bootstrap.lua")) -}}
+.config/hypr
+.config/hypr/**
+{{ end -}}

@@ -112,6 +112,7 @@ with disposable fixtures (no live credentials or network calls).
 | `~/.config/i3/` | `private_dot_config/i3/` | i3 window manager (Linux) |
 | `~/.config/sway/` | `private_dot_config/sway/` | Sway compositor (Linux) |
 | `~/.config/waybar/` | `private_dot_config/waybar/` | Waybar status bar (Linux) |
+| `~/.config/hypr/monitors.lua` | `private_dot_config/hypr/monitors.lua` | Omarchy only; built-in `eDP-1` at 2880×1800, 120 Hz, 1.5× scale |
 | `~/.config/sesh/` | `private_dot_config/sesh/` | Sesh session manager config |
 | `~/.config/code-server/` | `private_dot_config/code-server/` | code-server (via 1Password) |
 
